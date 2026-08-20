@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <code>smart-contracts</code> // <code>wallet-security</code> // <code>bash-automation</code>
+  <code>smart-contracts</code> // <code>sniper-bots</code> // <code>ai-tools</code>
 </p>
 
 <p align="center">
