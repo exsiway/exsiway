@@ -23,7 +23,7 @@ Building tools and systems around smart contracts, wallet security and automatio
 ### projects
 
 - **Smart contracts** — research, development and tooling
-- **Sniper bots** — automated on-chain execution for mints and tokens
+- **Sniper bots** — sniping launchpad token launches and NFT mints
 - **AI tools** — utilities and infrastructure for AI agents
 
 <p align="center">
