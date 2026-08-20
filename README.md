@@ -23,8 +23,8 @@ Building tools and systems around smart contracts, wallet security and automatio
 ### projects
 
 - **Smart contracts** — research, development and tooling
-- **Wallet security** — security-focused utilities and automation
-- **Bash automation** — scripts and infrastructure tooling
+- **Sniper bots** — automated on-chain execution for mints and tokens
+- **AI tools** — utilities and infrastructure for AI agents
 
 <p align="center">
   <sub>build quietly. ship deliberately.</sub>
