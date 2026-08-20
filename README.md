@@ -18,7 +18,7 @@
 
 ### about
 
-Building tools and systems around smart contracts, wallet security and automation.
+Building fast on-chain sniping bots, smart-contract tooling and AI-agent infrastructure — execution and automation over hype.
 
 ### projects
 
